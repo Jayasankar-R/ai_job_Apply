@@ -1,0 +1,14 @@
+{
+  "name": "aijobfind",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@10.11.0",
+  "scripts": {
+    "build": "pnpm -r build",
+    "dev": "pnpm --parallel --filter @aijobfind/backend --filter @aijobfind/frontend dev",
+    "dev:backend": "pnpm --filter @aijobfind/backend dev",
+    "dev:frontend": "pnpm --filter @aijobfind/frontend dev",
+    "lint": "pnpm -r lint",
+    "typecheck": "pnpm -r typecheck"
+  }
+}
